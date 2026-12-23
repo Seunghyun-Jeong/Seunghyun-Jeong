@@ -11,7 +11,7 @@
 
 ### [outplanetton](https://github.com/Seunghyun-Jeong/outplanetton)
 
-**메인, 알림, DM 세 서비스로 나눈 MSA 구조의 사진 SNS**
+**사진과 글을 올리고 팔로우, 댓글, DM으로 소통하는 인스타그램형 SNS**
 
 <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=F89820"/> <img src="https://img.shields.io/badge/Spring%20Boot-000000?style=flat-square&logo=springboot&logoColor=6DB33F"/> <img src="https://img.shields.io/badge/JPA-000000?style=flat-square&logo=hibernate&logoColor=BCAE79"/> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=4479A1"/> <img src="https://img.shields.io/badge/Kafka-000000?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=FF4438"/> <img src="https://img.shields.io/badge/Kubernetes-000000?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
 
@@ -21,6 +21,7 @@
 | 전체 피드 첫 페이지 조회(MySQL, 30만 건) | 284ms | **0.07ms** |
 | 동시 재발급 요청 12건에 발급된 토큰 | 8개 | **1개** |
 
+- 메인, 알림, DM 세 서비스로 나눈 MSA 구조
 - Transactional Outbox와 멱등 컨슈머로 알림 유실과 중복 처리 방지
 
 <br/>
