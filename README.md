@@ -3,8 +3,6 @@
 ![header](https://svg-banners.vercel.app/api?type=glitch&text1=Seunghyun&width=800&height=300)
 </div>
 
-## 정승현 | 백엔드 개발자
-
 기능을 설계할 때 예외 케이스와 실패 시나리오부터 정의하는 백엔드 개발자입니다.
 
 ## Projects
