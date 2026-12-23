@@ -9,7 +9,7 @@
 
 ## Projects
 
-### 🪐 [outplanetton](https://github.com/Seunghyun-Jeong/outplanetton)
+### [outplanetton](https://github.com/Seunghyun-Jeong/outplanetton)
 
 **메인, 알림, DM 세 서비스로 나눈 MSA 구조의 사진 SNS**
 
@@ -25,7 +25,7 @@
 
 <br/>
 
-### 🛡️ [with-won](https://github.com/Seunghyun-Jeong/with-won)
+### [with-won](https://github.com/Seunghyun-Jeong/with-won)
 
 **보이스피싱 피해구제 심사 지원 서비스, 6인 팀의 팀장으로 AI와 백엔드 파트 담당**
 
