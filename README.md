@@ -9,23 +9,35 @@
 
 ## Projects
 
-### [outplanetton](https://github.com/Seunghyun-Jeong/outplanetton) | 사진 SNS
+### 🪐 [outplanetton](https://github.com/Seunghyun-Jeong/outplanetton)
 
-Java, Spring Boot, JPA, MySQL, Kafka, Redis, Kubernetes
+**메인, 알림, DM 세 서비스로 나눈 MSA 구조의 사진 SNS**
 
-- 메인, 알림, DM 세 서비스로 나눈 MSA 구조
+<img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=F89820"/> <img src="https://img.shields.io/badge/Spring%20Boot-000000?style=flat-square&logo=springboot&logoColor=6DB33F"/> <img src="https://img.shields.io/badge/JPA-000000?style=flat-square&logo=hibernate&logoColor=BCAE79"/> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=4479A1"/> <img src="https://img.shields.io/badge/Kafka-000000?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=FF4438"/> <img src="https://img.shields.io/badge/Kubernetes-000000?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
+
+| 개선한 것 | 전 | 후 |
+|:---|---:|---:|
+| 게시글 100건 조회 쿼리 | 321회 | **5회** |
+| 전체 피드 첫 페이지 조회(MySQL, 30만 건) | 284ms | **0.07ms** |
+| 동시 재발급 요청 12건에 발급된 토큰 | 8개 | **1개** |
+
 - Transactional Outbox와 멱등 컨슈머로 알림 유실과 중복 처리 방지
-- 게시글 100건 조회 쿼리 321회에서 5회로 감소
-- 전체 피드 첫 페이지 조회 284ms에서 0.07ms로 단축(MySQL, 30만 건)
 
-### [with-won](https://github.com/Seunghyun-Jeong/with-won) | 보이스피싱 피해구제 심사 지원 서비스
+<br/>
 
-Java, Spring Boot, JPA, MySQL, Claude API, CLOVA OCR
+### 🛡️ [with-won](https://github.com/Seunghyun-Jeong/with-won)
 
-- 6인 팀의 팀장, AI와 백엔드 파트 담당
-- 외부 LLM 호출 전 개인정보 마스킹과 가명 처리
-- LLM 결과의 근거를 원문과 코드로 대조해 검증
-- OCR과 LLM 호출을 DB 폴링 작업 큐로 처리하고 일시적 실패는 재시도
+**보이스피싱 피해구제 심사 지원 서비스, 6인 팀의 팀장으로 AI와 백엔드 파트 담당**
+
+<img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=F89820"/> <img src="https://img.shields.io/badge/Spring%20Boot-000000?style=flat-square&logo=springboot&logoColor=6DB33F"/> <img src="https://img.shields.io/badge/JPA-000000?style=flat-square&logo=hibernate&logoColor=BCAE79"/> <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=4479A1"/> <img src="https://img.shields.io/badge/Claude%20API-000000?style=flat-square&logo=claude&logoColor=D97757"/> <img src="https://img.shields.io/badge/CLOVA%20OCR-000000?style=flat-square&logo=naver&logoColor=03C75A"/>
+
+| 구현한 것 | 내용 |
+|:---|:---|
+| 개인정보 보호 | 외부 LLM 호출 전 **마스킹과 가명 처리** |
+| AI 결과 검증 | LLM이 낸 근거를 **원문과 코드로 대조** |
+| AI 작업 큐 | OCR과 LLM 호출을 **DB 폴링 큐**로 처리, 일시적 실패는 재시도 |
+
+<br/>
 
 ## Tech Stack
 
